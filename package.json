@@ -1,0 +1,28 @@
+{
+  "name": "request-reply-ts",
+  "version": "1.0.0",
+  "description": "Implementação do protocolo Request-Reply (Coulouris, cap. 5.2) em TypeScript sobre UDP",
+  "private": true,
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "server": "ts-node src/demo-server.ts",
+    "client": "ts-node src/demo-client.ts"
+  },
+  "keywords": [
+    "request-reply",
+    "rpc",
+    "udp",
+    "distributed-systems",
+    "coulouris"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
